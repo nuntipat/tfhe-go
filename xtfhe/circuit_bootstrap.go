@@ -104,6 +104,7 @@ func (e *CircuitBootstrapper[T]) ShallowCopy() *CircuitBootstrapper[T] {
 	return &CircuitBootstrapper[T]{
 		ManyLUTEvaluator: e.ManyLUTEvaluator.ShallowCopy(),
 		BFVEvaluator:     e.BFVEvaluator.ShallowCopy(),
+		Decomposer:       e.Decomposer.ShallowCopy(),
 
 		Parameters:    e.Parameters,
 		EvaluationKey: e.EvaluationKey,
